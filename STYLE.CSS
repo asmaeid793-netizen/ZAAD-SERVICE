@@ -1,0 +1,181 @@
+/* IPHONE 16 MOCKUP */
+
+.phone {
+    width: 350px;
+    min-height: 740px;
+    background: linear-gradient(
+        145deg,
+        #55565a,
+        #17181b,
+        #34363a
+    );
+    border: 5px solid #77797e;
+    border-radius: 48px;
+    padding: 10px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.45);
+    position: relative;
+    margin: 20px auto;
+}
+
+/* SIDE BUTTONS */
+
+.phone::before {
+    content: "";
+    position: absolute;
+    left: -9px;
+    top: 130px;
+    width: 5px;
+    height: 75px;
+    background: #77797e;
+    border-radius: 5px;
+}
+
+.phone::after {
+    content: "";
+    position: absolute;
+    right: -9px;
+    top: 170px;
+    width: 5px;
+    height: 90px;
+    background: #77797e;
+    border-radius: 5px;
+}
+
+/* DYNAMIC ISLAND */
+
+.speaker {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 115px;
+    height: 32px;
+    background: #050505;
+    border-radius: 25px;
+    z-index: 5;
+    margin: 0;
+}
+
+/* SCREEN */
+
+.screen {
+    background: #ffffff;
+    border-radius: 38px;
+    min-height: 700px;
+    padding: 65px 16px 25px;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+/* ZAAD TITLE */
+
+.screen h3 {
+    text-align: center;
+    color: #07552b;
+    font-size: 18px;
+    margin-bottom: 22px;
+}
+
+/* MENU */
+
+.menu p {
+    padding: 9px;
+    font-size: 14px;
+    color: #222;
+    border-radius: 12px;
+    margin-bottom: 5px;
+}
+
+/* HIDE HOME BUTTON */
+
+.home-button {
+    display: none;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 480px) {
+    .phone {
+        width: 310px;
+        min-height: 680px;
+    }
+
+    .screen {
+        min-height: 640px;
+    }
+}
+/* MAIN PAGE TITLE */
+header h2 {
+    text-align: center;
+    color: #087a3e;
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    margin: 25px 0;
+}
+
+/* PHONE SCREEN */
+.screen {
+    background: linear-gradient(180deg, #ffffff, #f0fff5);
+    border-radius: 38px;
+    min-height: 700px;
+    padding: 65px 16px 25px;
+    overflow-y: auto;
+}
+
+/* INNER TITLE */
+.screen h3 {
+    text-align: center;
+    color: #087a3e;
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 25px;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* MENU DESIGN */
+.menu p {
+    background: #e5f7ec;
+    border-left: 4px solid #07833e;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 8px 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #174b2d;
+}
+
+/* INPUT */
+.input-section input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #07833e;
+    border-radius: 12px;
+    box-sizing: border-box;
+    outline: none;
+    margin-top: 12px;
+}
+
+/* BUTTONS */
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.buttons button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    background: #07833e;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.buttons #cancelBtn {
+    background: #555;
+}
